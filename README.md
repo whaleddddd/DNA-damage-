@@ -1,4 +1,4 @@
-# 多柔比星 PK–PD 与 DNA damage memory 模型探索
+# PK–PD 与 DNA damage memory 模型探索
 
 SUM-149PT · Fig. 3 · Python / Jupyter Notebook
 
