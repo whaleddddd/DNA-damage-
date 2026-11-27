@@ -1,0 +1,21 @@
+{
+  "repository": "RainaYuWang/dox-pkpd",
+  "connected_account": "whaleddddd",
+  "github_permission": "read-only (pull=true, push=false)",
+  "github_upload_status": "not uploaded",
+  "original_uploaded_filename": "dox_pkpd_fig3_python(2).ipynb",
+  "original_sha256": "36afd455c4a9f3998d42b06272550820fc249bff5efc92685d8370ba7b6ded86",
+  "repo_changes": [
+    "README.md",
+    "docs/DATA_SOURCES.md",
+    "notebooks/dox_pkpd_fig3_python.ipynb",
+    "notebooks/requirements.txt",
+    "notebooks/README.md"
+  ],
+  "notebook_edits": [
+    "fix one unexpected leading space in code cell 89",
+    "clear output content and execution counters"
+  ],
+  "validation": "static compile() check passed for all code cells; end-to-end execution not run",
+  "historical_repo_files_unchanged": true
+}
