@@ -37,7 +37,13 @@ $$\frac{dC_F}{dt}=k_{EF}\frac{V_E}{V_I}C_E-(k_{FE}+k_{FB})C_F+k_{BF}C_B$$
 
 $$\frac{dC_B}{dt}=k_{FB}C_F-k_{BF}C_B$$
 
-$$C_E(t)=\begin{cases}C_{dose},&0\le t<T_{wash}\\0,&t\ge T_{wash}\end{cases}$$
+```math
+C_E(t)=
+\begin{cases}
+C_{\mathrm{dose}}, & 0 \leq t < T_{\mathrm{wash}} \\
+0, & t \geq T_{\mathrm{wash}}
+\end{cases}
+```
 
 初始 $C_F=C_B=0$。洗脱时胞内状态连续。
 
